@@ -163,7 +163,7 @@ p {
 }
 
 .header-inner {
-  height: 82px;
+  min-height: 92px;
   display: flex;
   align-items: center;
   justify-content: space-between;
@@ -173,7 +173,7 @@ p {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
   font-family: "Manrope", sans-serif;
   font-weight: 800;
   color: var(--deep);
@@ -183,13 +183,13 @@ p {
   display: block;
   height: 80px;
   width: auto;
-  max-width: 145px;
+  max-width: 160px;
   object-fit: contain;
 }
 
 .brand-name {
   font-family: "Manrope", sans-serif;
-  font-size: clamp(1.65rem, 2.2vw, 2.15rem);
+  font-size: clamp(1.75rem, 2.3vw, 2.2rem);
   font-weight: 800;
   line-height: 1;
   letter-spacing: -0.03em;
@@ -883,13 +883,14 @@ p {
 .footer {
   background: #143f40;
   color: #d1e1db;
-  padding: 28px 0;
+  padding: 36px 0;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
 }
 
 .footer-inner {
   display: flex;
   justify-content: space-between;
-  gap: 20px;
+  gap: 24px;
   align-items: center;
   font-size: .82rem;
 }
@@ -934,26 +935,28 @@ p {
 
 .footer-socials {
   display: flex;
-  align-items: center;
-  gap: 14px;
-  flex-wrap: wrap;
+  flex-direction: column;
+  align-items: flex-end;
+  gap: 10px;
 }
 
 .footer-social-label {
-  font-size: 0.85rem;
-  font-weight: 700;
-  color: #e6f1ed;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+  color: #b9d0c7;
 }
 
 .social-links {
   display: flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
 }
 
 .social-btn {
-  width: 40px;
-  height: 40px;
+  width: 42px;
+  height: 42px;
   border-radius: 50%;
   background: rgba(255, 254, 250, 0.12);
   border: 1px solid rgba(255, 254, 250, 0.25);
@@ -1023,11 +1026,11 @@ p {
   }
 
   .header-inner {
-    height: 68px;
+    min-height: 68px;
   }
 
   .brand-logo {
-    height: 42px;
+    height: 44px;
     max-width: 110px;
   }
 
@@ -1220,6 +1223,7 @@ p {
   }
 
   .footer-socials {
+    align-items: flex-start;
     margin-top: 6px;
   }
 }

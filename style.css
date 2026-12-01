@@ -1249,6 +1249,7 @@ p {
   .meter-fill {
     width: 100%;
   }
+}
 
   /* Service Walkthrough */
 .walkthrough {
@@ -1267,6 +1268,7 @@ p {
 
 .video-card {
   max-width: 980px;
+  margin: 0 auto;
   background: var(--white);
   border: 1px solid var(--line);
   border-radius: 28px;

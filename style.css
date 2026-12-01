@@ -1249,4 +1249,52 @@ p {
   .meter-fill {
     width: 100%;
   }
+
+  .walkthrough {
+  background: var(--cream);
+}
+
+.walkthrough-grid {
+  display: grid;
+  grid-template-columns: .78fr 1.22fr;
+  gap: 64px;
+  align-items: center;
+}
+
+.walkthrough-copy p {
+  font-size: 1.08rem;
+  margin-bottom: 22px;
+}
+
+.video-card {
+  background: var(--white);
+  border: 1px solid var(--line);
+  border-radius: 28px;
+  padding: 14px;
+  box-shadow: var(--shadow);
+}
+
+.video-frame {
+  border-radius: 18px;
+  overflow: hidden;
+  background: #143f40;
+}
+
+.video-frame iframe {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  border: 0;
+}
+
+@media (max-width: 760px) {
+  .walkthrough-grid {
+    grid-template-columns: 1fr;
+    gap: 28px;
+  }
+
+  .video-card {
+    padding: 10px;
+    border-radius: 22px;
+  }
 }

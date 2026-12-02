@@ -257,17 +257,16 @@
    <section id="booking-demo" class="section booking-demo canva-section" aria-labelledby="booking-demo-title">
     <div class="wrap">
      <div class="section-head reveal">
-      <span class="eyebrow">Interactive service demo</span>
-      <h2 id="booking-demo-title">Booking request & manager suitability check.</h2>
-      <p>Test how a family or client submits a bathing request and how a CareBath manager evaluates suitability before confirming.</p>
+      <span class="eyebrow">Booking UI prototype</span>
+      <h2 id="booking-demo-title">Request a home bathing session.</h2>
+      <p>Interactive assignment booking interface illustrating proposed options, PJ coverage, and non-medical care scope.</p>
      </div>
 
-     <div class="demo-workspace reveal">
-      <!-- Customer Side -->
+     <div class="demo-workspace single-flow reveal">
       <div class="demo-panel canva-card">
        <div class="panel-head">
-        <span class="panel-tag">01 · Customer / Family View</span>
-        <h3>Request a home bathing session</h3>
+        <span class="panel-tag">Customer Booking Form</span>
+        <h3>Session details</h3>
        </div>
 
        <form id="booking-form" class="booking-form">
@@ -280,13 +279,13 @@
          <div class="field-row">
           <label for="service-type">Proposed service</label>
           <select id="service-type" name="serviceType">
-           <option value="Shower Bathing (RM120)">Shower Bathing — RM120</option>
-           <option value="Immersion Bathing (RM150)">Immersion Bathing — RM150</option>
+           <option value="Shower Bathing" data-price="120">Shower Bathing — RM120 / session</option>
+           <option value="Immersion Bathing" data-price="150">Immersion Bathing — RM150 / session</option>
           </select>
          </div>
 
          <div class="field-row">
-          <label for="distance-km">Distance from PJ</label>
+          <label for="distance-km">Location relative to PJ</label>
           <select id="distance-km" name="distanceKm">
            <option value="Within 20 km of PJ">Within 20 km of PJ</option>
            <option value="Beyond 20 km of PJ">Beyond 20 km of PJ</option>
@@ -304,8 +303,8 @@
         </div>
 
         <div class="field-row">
-         <label for="preferred-slot">Preferred visit window</label>
-         <input id="preferred-slot" name="preferredSlot" type="text" placeholder="e.g., Saturday, 9:30 AM">
+         <label for="preferred-slot">Preferred day & time window</label>
+         <input id="preferred-slot" name="preferredSlot" type="text" placeholder="e.g., Saturday, 9:30 AM – 11:00 AM">
         </div>
 
         <label class="checkbox-row">
@@ -313,41 +312,18 @@
          <span>Include optional +RM10 Pay-It-Forward add-on (proposed)</span>
         </label>
 
-        <button type="submit" class="btn-primary canva-button">Submit booking request</button>
+        <button type="submit" class="btn-primary canva-button">Preview booking request</button>
        </form>
       </div>
 
-      <!-- Manager Side -->
-      <div class="demo-panel manager-panel canva-card">
+      <div class="demo-panel summary-panel canva-card" aria-live="polite">
        <div class="panel-head">
-        <span class="panel-tag manager-tag">02 · Manager Console</span>
-        <h3>Suitability review & booking confirmation</h3>
+        <span class="panel-tag manager-tag">Request Summary</span>
+        <h3>Booking preview</h3>
        </div>
 
-       <div id="queue-list" class="queue-list" aria-label="Submitted booking requests"></div>
-
-       <div id="review-workspace" class="review-box">
-        <div class="review-top">
-         <div>
-          <span class="eyebrow compact-eyebrow">Selected request</span>
-          <h4 id="rev-title">Select or submit a request</h4>
-          <p id="rev-meta" class="rev-meta"></p>
-         </div>
-         <span id="rev-badge" class="status-pill pending">Pending review</span>
-        </div>
-
-        <div id="suitability-flags" class="flags-box"></div>
-
-        <div class="field-row">
-         <label for="manager-note">Manager assessment note</label>
-         <input id="manager-note" type="text" placeholder="e.g., Confirmed non-medical; within 20 km PJ radius.">
-        </div>
-
-        <div class="action-buttons">
-         <button id="btn-confirm" type="button" class="btn-confirm">Confirm booking</button>
-         <button id="btn-followup" type="button" class="btn-secondary">Needs check-in</button>
-         <button id="btn-decline" type="button" class="btn-decline">Decline (out of scope)</button>
-        </div>
+       <div id="booking-summary" class="summary-content">
+        <p class="summary-placeholder">Fill in and submit the form to generate a sample booking summary for your presentation.</p>
        </div>
       </div>
      </div>
@@ -524,141 +500,53 @@
      links.forEach((a,i)=>a.classList.toggle('active',i===current));
      scrollPending=false;
    }
-   const initialRequests = [
-     {
-       id: 'CB-101',
-       name: 'Encik Lim (68) — via son Daniel',
-       service: 'Shower Bathing (RM120)',
-       distance: 'Within 20 km of PJ',
-       scope: 'Non-medical bathing & balance/standing support',
-       slot: 'Fri, 10:00 AM',
-       addOn: true,
-       status: 'Pending review',
-       note: ''
-     },
-     {
-       id: 'CB-102',
-       name: 'Puan Siti — via caregiver',
-       service: 'Immersion Bathing (RM150)',
-       distance: 'Within 20 km of PJ',
-       scope: 'Wound care / nursing / clinical medical care',
-       slot: 'Mon, 2:00 PM',
-       addOn: false,
-       status: 'Pending review',
-       note: ''
-     }
-   ];
+   const bookingFormEl = document.getElementById('booking-form');
+   const bookingSummaryEl = document.getElementById('booking-summary');
 
-   let bookings = [...initialRequests];
-   let selectedId = bookings[0].id;
+   if (bookingFormEl && bookingSummaryEl) {
+     bookingFormEl.addEventListener('submit', e => {
+       e.preventDefault();
+       const name = document.getElementById('client-name').value.trim() || 'Sample Family Request';
+       const serviceSelect = document.getElementById('service-type');
+       const serviceName = serviceSelect.value;
+       const basePrice = Number(serviceSelect.selectedOptions[0]?.dataset.price || 120);
+       const distance = document.getElementById('distance-km').value;
+       const scope = document.getElementById('care-scope').value;
+       const slot = document.getElementById('preferred-slot').value.trim() || 'Flexible / To be arranged';
+       const addOn = document.getElementById('pay-forward-opt').checked;
+       const total = basePrice + (addOn ? 10 : 0);
 
-   const queueListEl = document.getElementById('queue-list');
-   const revTitleEl = document.getElementById('rev-title');
-   const revMetaEl = document.getElementById('rev-meta');
-   const revBadgeEl = document.getElementById('rev-badge');
-   const flagsBoxEl = document.getElementById('suitability-flags');
-   const managerNoteEl = document.getElementById('manager-note');
+       const outOfScope =
+         scope.toLowerCase().includes('wound') ||
+         scope.toLowerCase().includes('clinical') ||
+         distance.toLowerCase().includes('beyond');
 
-   function evaluateSuitability(item) {
-     const issues = [];
-     if (item.scope.toLowerCase().includes('wound care') || item.scope.toLowerCase().includes('medical')) {
-       issues.push('Outside non-medical scope: CareBath does not provide medical, nursing, or wound care.');
-     }
-     if (item.distance.toLowerCase().includes('beyond')) {
-       issues.push('Outside service radius: Current proposed coverage is within 20 km of PJ.');
-     }
-     return issues;
-   }
+       const noticeHtml = outOfScope
+         ? `<div class="flags-box warning"><strong>Assignment note:</strong> Selected option flags a potential non-medical or 20 km PJ radius boundary that would normally require a follow-up check.</div>`
+         : `<div class="flags-box suitable"><strong>Assignment note:</strong> Fits proposed non-medical home bathing and 20 km PJ service parameters (prototype UI only).</div>`;
 
-   function renderDemo() {
-     queueListEl.innerHTML = '';
-     bookings.forEach(item => {
-       const btn = document.createElement('button');
-       btn.type = 'button';
-       btn.className = 'queue-item' + (item.id === selectedId ? ' active' : '');
-       const statusClass =
-         item.status === 'Confirmed' ? 'confirmed' :
-         item.status === 'Declined' ? 'declined' :
-         item.status === 'Needs check-in' ? 'followup' : 'pending';
-       btn.innerHTML = `
-         <div>
-           <strong>${item.name}</strong>
-           <span>${item.service} · ${item.distance}${item.addOn ? ' · +RM10' : ''}</span>
+       bookingSummaryEl.innerHTML = `
+         <div class="summary-card-box">
+           <div class="summary-top">
+             <div>
+               <span class="eyebrow compact-eyebrow">Draft request recorded</span>
+               <h4>${name}</h4>
+             </div>
+             <span class="status-pill pending">Prototype preview</span>
+           </div>
+           <dl class="summary-list">
+             <div><dt>Service</dt><dd>${serviceName} (RM${basePrice})</dd></div>
+             <div><dt>Service area</dt><dd>${distance}</dd></div>
+             <div><dt>Care profile</dt><dd>${scope}</dd></div>
+             <div><dt>Preferred slot</dt><dd>${slot}</dd></div>
+             <div><dt>Add-on</dt><dd>${addOn ? '+RM10 Pay-It-Forward (proposed)' : 'None'}</dd></div>
+             <div><dt>Proposed total</dt><dd><strong>RM${total}</strong></dd></div>
+           </dl>
+           ${noticeHtml}
          </div>
-         <span class="status-pill ${statusClass}">${item.status}</span>
        `;
-       btn.addEventListener('click', () => {
-         selectedId = item.id;
-         renderDemo();
-       });
-       queueListEl.appendChild(btn);
      });
-
-     const current = bookings.find(b => b.id === selectedId) || bookings[0];
-     if (!current) return;
-
-     revTitleEl.textContent = `${current.name} (${current.id})`;
-     revMetaEl.textContent = `${current.service} · ${current.distance} · Slot: ${current.slot || 'Flexible'}${current.addOn ? ' · Includes +RM10 Pay-It-Forward' : ''}`;
-
-     const badgeClass =
-       current.status === 'Confirmed' ? 'confirmed' :
-       current.status === 'Declined' ? 'declined' :
-       current.status === 'Needs check-in' ? 'followup' : 'pending';
-     revBadgeEl.className = `status-pill ${badgeClass}`;
-     revBadgeEl.textContent = current.status;
-
-     const issues = evaluateSuitability(current);
-     if (issues.length === 0) {
-       flagsBoxEl.className = 'flags-box suitable';
-       flagsBoxEl.innerHTML = '<strong>Suitability check: Suitable for non-medical review.</strong> Within PJ service area and aligned with personal bathing assistance.';
-     } else {
-       flagsBoxEl.className = 'flags-box warning';
-       flagsBoxEl.innerHTML = `<strong>Suitability alert:</strong><ul>${issues.map(i => `<li>${i}</li>`).join('')}</ul>`;
-     }
-
-     managerNoteEl.value = current.note || '';
    }
-
-   function setDecision(newStatus) {
-     const target = bookings.find(b => b.id === selectedId);
-     if (!target) return;
-     target.status = newStatus;
-     target.note = managerNoteEl.value.trim();
-     renderDemo();
-   }
-
-   document.getElementById('booking-form').addEventListener('submit', e => {
-     e.preventDefault();
-     const name = document.getElementById('client-name').value.trim() || 'New Family Request';
-     const service = document.getElementById('service-type').value;
-     const distance = document.getElementById('distance-km').value;
-     const scope = document.getElementById('care-scope').value;
-     const slot = document.getElementById('preferred-slot').value.trim() || 'To be scheduled';
-     const addOn = document.getElementById('pay-forward-opt').checked;
-
-     const newEntry = {
-       id: 'CB-' + String(100 + bookings.length + 1),
-       name,
-       service,
-       distance,
-       scope,
-       slot,
-       addOn,
-       status: 'Pending review',
-       note: ''
-     };
-
-     bookings = [newEntry, ...bookings];
-     selectedId = newEntry.id;
-     e.target.reset();
-     renderDemo();
-   });
-
-   document.getElementById('btn-confirm').addEventListener('click', () => setDecision('Confirmed'));
-   document.getElementById('btn-followup').addEventListener('click', () => setDecision('Needs check-in'));
-   document.getElementById('btn-decline').addEventListener('click', () => setDecision('Declined'));
-
-   renderDemo();
    addEventListener('scroll',()=>{if(!scrollPending){scrollPending=true;requestAnimationFrame(updateScroll)}},{passive:true});
    addEventListener('resize',updateScroll);
    updateScroll();

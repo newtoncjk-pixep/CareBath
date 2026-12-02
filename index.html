@@ -27,6 +27,7 @@
      <a href="#audience">Who we serve</a>
      <a href="#services">Services</a>
      <a href="#journey">How it works</a>
+     <a href="#booking-demo">Bookings</a>
      <a href="#pay-it-forward">Giving back</a>
     </nav>
     <button id="menu-toggle" class="menu-toggle canva-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
@@ -249,6 +250,105 @@
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
         allowfullscreen>
        </iframe>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section id="booking-demo" class="section booking-demo canva-section" aria-labelledby="booking-demo-title">
+    <div class="wrap">
+     <div class="section-head reveal">
+      <span class="eyebrow">Interactive service demo</span>
+      <h2 id="booking-demo-title">Booking request & manager suitability check.</h2>
+      <p>Test how a family or client submits a bathing request and how a CareBath manager evaluates suitability before confirming.</p>
+     </div>
+
+     <div class="demo-workspace reveal">
+      <!-- Customer Side -->
+      <div class="demo-panel canva-card">
+       <div class="panel-head">
+        <span class="panel-tag">01 · Customer / Family View</span>
+        <h3>Request a home bathing session</h3>
+       </div>
+
+       <form id="booking-form" class="booking-form">
+        <div class="field-row">
+         <label for="client-name">Care recipient / contact name</label>
+         <input id="client-name" name="clientName" type="text" placeholder="e.g., Madam Tan (via daughter Mei)" required>
+        </div>
+
+        <div class="field-grid-2">
+         <div class="field-row">
+          <label for="service-type">Proposed service</label>
+          <select id="service-type" name="serviceType">
+           <option value="Shower Bathing (RM120)">Shower Bathing — RM120</option>
+           <option value="Immersion Bathing (RM150)">Immersion Bathing — RM150</option>
+          </select>
+         </div>
+
+         <div class="field-row">
+          <label for="distance-km">Distance from PJ</label>
+          <select id="distance-km" name="distanceKm">
+           <option value="Within 20 km of PJ">Within 20 km of PJ</option>
+           <option value="Beyond 20 km of PJ">Beyond 20 km of PJ</option>
+          </select>
+         </div>
+        </div>
+
+        <div class="field-row">
+         <label for="care-scope">Care & mobility profile</label>
+         <select id="care-scope" name="careScope">
+          <option value="Non-medical bathing & balance/standing support">Non-medical bathing & balance/standing support</option>
+          <option value="Mild mobility limitation (uses aid / seated option)">Mild mobility limitation (uses aid / seated option)</option>
+          <option value="Wound care / nursing / clinical medical care">Wound care / nursing / clinical medical care</option>
+         </select>
+        </div>
+
+        <div class="field-row">
+         <label for="preferred-slot">Preferred visit window</label>
+         <input id="preferred-slot" name="preferredSlot" type="text" placeholder="e.g., Saturday, 9:30 AM">
+        </div>
+
+        <label class="checkbox-row">
+         <input id="pay-forward-opt" type="checkbox">
+         <span>Include optional +RM10 Pay-It-Forward add-on (proposed)</span>
+        </label>
+
+        <button type="submit" class="btn-primary canva-button">Submit booking request</button>
+       </form>
+      </div>
+
+      <!-- Manager Side -->
+      <div class="demo-panel manager-panel canva-card">
+       <div class="panel-head">
+        <span class="panel-tag manager-tag">02 · Manager Console</span>
+        <h3>Suitability review & booking confirmation</h3>
+       </div>
+
+       <div id="queue-list" class="queue-list" aria-label="Submitted booking requests"></div>
+
+       <div id="review-workspace" class="review-box">
+        <div class="review-top">
+         <div>
+          <span class="eyebrow compact-eyebrow">Selected request</span>
+          <h4 id="rev-title">Select or submit a request</h4>
+          <p id="rev-meta" class="rev-meta"></p>
+         </div>
+         <span id="rev-badge" class="status-pill pending">Pending review</span>
+        </div>
+
+        <div id="suitability-flags" class="flags-box"></div>
+
+        <div class="field-row">
+         <label for="manager-note">Manager assessment note</label>
+         <input id="manager-note" type="text" placeholder="e.g., Confirmed non-medical; within 20 km PJ radius.">
+        </div>
+
+        <div class="action-buttons">
+         <button id="btn-confirm" type="button" class="btn-confirm">Confirm booking</button>
+         <button id="btn-followup" type="button" class="btn-secondary">Needs check-in</button>
+         <button id="btn-decline" type="button" class="btn-decline">Decline (out of scope)</button>
+        </div>
+       </div>
       </div>
      </div>
     </div>

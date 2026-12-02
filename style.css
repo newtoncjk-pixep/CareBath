@@ -1271,74 +1271,9 @@ p {
   box-shadow: var(--shadow);
 }
 
-.panel-head {
-  margin-bottom: 22px;
-}
-
-.panel-tag {
-  display: inline-block;
-  font-size: .72rem;
-  font-weight: 800;
-  letter-spacing: .12em;
-  text-transform: uppercase;
-  color: var(--teal);
-  background: var(--sea);
-  padding: 5px 11px;
-  border-radius: 999px;
-  margin-bottom: 10px;
-}
-
-.panel-tag.manager-tag {
-  color: var(--deep);
-  background: #f5eee7;
-}
-
-.panel-head h3 {
-  margin: 0;
-  font-size: 1.35rem;
-}
-
-.booking-form {
-  display: grid;
-  gap: 16px;
-}
-
-.field-grid-2 {
-  display: grid;
-  grid-template-columns: 1fr 1fr;
-  gap: 14px;
-}
-
 .field-row {
   display: grid;
   gap: 6px;
-}
-
-.field-row label {
-  font-size: .84rem;
-  font-weight: 700;
-  color: var(--ink);
-}
-
-.field-row input,
-.field-row select {
-  width: 100%;
-  padding: 11px 14px;
-  border-radius: 14px;
-  border: 1px solid #cad9d1;
-  background: var(--cream);
-  color: var(--ink);
-  font-family: "DM Sans", sans-serif;
-  font-size: .92rem;
-}
-
-.checkbox-row {
-  display: flex;
-  align-items: center;
-  gap: 10px;
-  font-size: .88rem;
-  color: var(--muted);
-  cursor: pointer;
 }
 
 .btn-primary {
@@ -1352,164 +1287,58 @@ p {
   transition: background-color .2s ease, transform .2s ease;
 }
 
-.btn-primary:hover {
-  background: var(--deep);
-  transform: translateY(-1px);
+.flags-box {
+  padding: 13px 15px;
+  border-radius: 16px;
+  font-size: .86rem;
+}
+.summary-placeholder {
+  margin: 0;
+  font-size: .95rem;
 }
 
-.queue-list {
+.summary-card-box {
   display: grid;
-  gap: 10px;
-  margin-bottom: 20px;
+  gap: 16px;
 }
 
-.queue-item {
-  width: 100%;
-  text-align: left;
-  display: flex;
-  justify-content: space-between;
-  align-items: center;
-  gap: 12px;
-  padding: 13px 16px;
-  border-radius: 18px;
-  border: 1px solid var(--line);
-  background: var(--cream);
-  color: var(--ink);
-}
-
-.queue-item.active {
-  border-color: var(--teal);
-  background: #eef6f1;
-}
-
-.queue-item strong {
-  display: block;
-  font-size: .92rem;
-}
-
-.queue-item span {
-  font-size: .8rem;
-  color: var(--muted);
-}
-
-.status-pill {
-  flex: none;
-  font-size: .74rem;
-  font-weight: 800;
-  padding: 5px 11px;
-  border-radius: 999px;
-  white-space: nowrap;
-}
-
-.status-pill.pending {
-  background: #f5eee7;
-  color: #8a4b38;
-}
-
-.status-pill.confirmed {
-  background: #dff0e6;
-  color: var(--deep);
-}
-
-.status-pill.followup {
-  background: #e3f1eb;
-  color: var(--teal);
-}
-
-.status-pill.declined {
-  background: #f9e3de;
-  color: #9c3d2b;
-}
-
-.review-box {
-  border-top: 1px solid var(--line);
-  padding-top: 18px;
-  display: grid;
-  gap: 14px;
-}
-
-.review-top {
+.summary-top {
   display: flex;
   justify-content: space-between;
   align-items: start;
   gap: 12px;
 }
 
-.compact-eyebrow {
-  margin-bottom: 6px;
+.summary-top h4 {
+  margin: 0;
+  font-size: 1.15rem;
 }
 
-.rev-meta {
-  font-size: .85rem;
-  margin: 4px 0 0;
-}
-
-.flags-box {
-  padding: 13px 15px;
-  border-radius: 16px;
-  font-size: .86rem;
-}
-
-.flags-box.suitable {
-  background: #e9f4ee;
-  color: var(--deep);
-}
-
-.flags-box.warning {
-  background: #fdf0ec;
-  color: #873525;
-}
-
-.flags-box ul {
-  margin: 6px 0 0;
-  padding-left: 18px;
-}
-
-.action-buttons {
-  display: flex;
-  flex-wrap: wrap;
+.summary-list {
+  margin: 0;
+  display: grid;
   gap: 10px;
+  border-top: 1px solid var(--line);
+  border-bottom: 1px solid var(--line);
+  padding: 14px 0;
 }
 
-.btn-confirm,
-.btn-secondary,
-.btn-decline {
-  border: 0;
-  border-radius: 14px;
-  padding: 10px 14px;
-  font-size: .85rem;
+.summary-list > div {
+  display: flex;
+  justify-content: space-between;
+  gap: 16px;
+  font-size: .88rem;
+}
+
+.summary-list dt {
+  color: var(--muted);
+}
+
+.summary-list dd {
+  margin: 0;
   font-weight: 700;
-}
-
-.btn-confirm {
-  background: var(--teal);
-  color: #ffffff;
-}
-
-.btn-secondary {
-  background: var(--sea);
-  color: var(--deep);
-}
-
-.btn-decline {
-  background: #f5e2dd;
-  color: #963827;
-}
-
-@media (max-width: 900px) {
-  .demo-workspace {
-    grid-template-columns: 1fr;
-  }
-}
-
-@media (max-width: 560px) {
-  .demo-panel {
-    padding: 22px;
-  }
-
-  .field-grid-2 {
-    grid-template-columns: 1fr;
-  }
+  color: var(--ink);
+  text-align: right;
 }
 
   /* Service Walkthrough */

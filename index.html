@@ -524,6 +524,141 @@
      links.forEach((a,i)=>a.classList.toggle('active',i===current));
      scrollPending=false;
    }
+   const initialRequests = [
+     {
+       id: 'CB-101',
+       name: 'Encik Lim (68) — via son Daniel',
+       service: 'Shower Bathing (RM120)',
+       distance: 'Within 20 km of PJ',
+       scope: 'Non-medical bathing & balance/standing support',
+       slot: 'Fri, 10:00 AM',
+       addOn: true,
+       status: 'Pending review',
+       note: ''
+     },
+     {
+       id: 'CB-102',
+       name: 'Puan Siti — via caregiver',
+       service: 'Immersion Bathing (RM150)',
+       distance: 'Within 20 km of PJ',
+       scope: 'Wound care / nursing / clinical medical care',
+       slot: 'Mon, 2:00 PM',
+       addOn: false,
+       status: 'Pending review',
+       note: ''
+     }
+   ];
+
+   let bookings = [...initialRequests];
+   let selectedId = bookings[0].id;
+
+   const queueListEl = document.getElementById('queue-list');
+   const revTitleEl = document.getElementById('rev-title');
+   const revMetaEl = document.getElementById('rev-meta');
+   const revBadgeEl = document.getElementById('rev-badge');
+   const flagsBoxEl = document.getElementById('suitability-flags');
+   const managerNoteEl = document.getElementById('manager-note');
+
+   function evaluateSuitability(item) {
+     const issues = [];
+     if (item.scope.toLowerCase().includes('wound care') || item.scope.toLowerCase().includes('medical')) {
+       issues.push('Outside non-medical scope: CareBath does not provide medical, nursing, or wound care.');
+     }
+     if (item.distance.toLowerCase().includes('beyond')) {
+       issues.push('Outside service radius: Current proposed coverage is within 20 km of PJ.');
+     }
+     return issues;
+   }
+
+   function renderDemo() {
+     queueListEl.innerHTML = '';
+     bookings.forEach(item => {
+       const btn = document.createElement('button');
+       btn.type = 'button';
+       btn.className = 'queue-item' + (item.id === selectedId ? ' active' : '');
+       const statusClass =
+         item.status === 'Confirmed' ? 'confirmed' :
+         item.status === 'Declined' ? 'declined' :
+         item.status === 'Needs check-in' ? 'followup' : 'pending';
+       btn.innerHTML = `
+         <div>
+           <strong>${item.name}</strong>
+           <span>${item.service} · ${item.distance}${item.addOn ? ' · +RM10' : ''}</span>
+         </div>
+         <span class="status-pill ${statusClass}">${item.status}</span>
+       `;
+       btn.addEventListener('click', () => {
+         selectedId = item.id;
+         renderDemo();
+       });
+       queueListEl.appendChild(btn);
+     });
+
+     const current = bookings.find(b => b.id === selectedId) || bookings[0];
+     if (!current) return;
+
+     revTitleEl.textContent = `${current.name} (${current.id})`;
+     revMetaEl.textContent = `${current.service} · ${current.distance} · Slot: ${current.slot || 'Flexible'}${current.addOn ? ' · Includes +RM10 Pay-It-Forward' : ''}`;
+
+     const badgeClass =
+       current.status === 'Confirmed' ? 'confirmed' :
+       current.status === 'Declined' ? 'declined' :
+       current.status === 'Needs check-in' ? 'followup' : 'pending';
+     revBadgeEl.className = `status-pill ${badgeClass}`;
+     revBadgeEl.textContent = current.status;
+
+     const issues = evaluateSuitability(current);
+     if (issues.length === 0) {
+       flagsBoxEl.className = 'flags-box suitable';
+       flagsBoxEl.innerHTML = '<strong>Suitability check: Suitable for non-medical review.</strong> Within PJ service area and aligned with personal bathing assistance.';
+     } else {
+       flagsBoxEl.className = 'flags-box warning';
+       flagsBoxEl.innerHTML = `<strong>Suitability alert:</strong><ul>${issues.map(i => `<li>${i}</li>`).join('')}</ul>`;
+     }
+
+     managerNoteEl.value = current.note || '';
+   }
+
+   function setDecision(newStatus) {
+     const target = bookings.find(b => b.id === selectedId);
+     if (!target) return;
+     target.status = newStatus;
+     target.note = managerNoteEl.value.trim();
+     renderDemo();
+   }
+
+   document.getElementById('booking-form').addEventListener('submit', e => {
+     e.preventDefault();
+     const name = document.getElementById('client-name').value.trim() || 'New Family Request';
+     const service = document.getElementById('service-type').value;
+     const distance = document.getElementById('distance-km').value;
+     const scope = document.getElementById('care-scope').value;
+     const slot = document.getElementById('preferred-slot').value.trim() || 'To be scheduled';
+     const addOn = document.getElementById('pay-forward-opt').checked;
+
+     const newEntry = {
+       id: 'CB-' + String(100 + bookings.length + 1),
+       name,
+       service,
+       distance,
+       scope,
+       slot,
+       addOn,
+       status: 'Pending review',
+       note: ''
+     };
+
+     bookings = [newEntry, ...bookings];
+     selectedId = newEntry.id;
+     e.target.reset();
+     renderDemo();
+   });
+
+   document.getElementById('btn-confirm').addEventListener('click', () => setDecision('Confirmed'));
+   document.getElementById('btn-followup').addEventListener('click', () => setDecision('Needs check-in'));
+   document.getElementById('btn-decline').addEventListener('click', () => setDecision('Declined'));
+
+   renderDemo();
    addEventListener('scroll',()=>{if(!scrollPending){scrollPending=true;requestAnimationFrame(updateScroll)}},{passive:true});
    addEventListener('resize',updateScroll);
    updateScroll();

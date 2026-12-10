@@ -1,26 +1,26 @@
-<!doctype html>
-<html lang="en">
- <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="theme-color" content="#f8f7f1">
-  <title>More Than a Bath, It's Care.</title>
-  <meta name="description" content="CareBath proposes comfortable, private, non-medical bathing assistance at home within 20 km of PJ.">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link rel="stylesheet" href="style.css">
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
-  <script src="https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js"></script>
- </head>
- <body>
-  <div id="progress" class="canva-progress" aria-hidden="true"></div>
-  <header id="site-header" class="site-header canva-header">
-   <div class="wrap header-inner">
-    <a class="brand canva-link" href="#top" aria-label="CareBath, back to top">
-     <img id="header-logo" class="brand-logo canva-image" src="Entrepreneurship.png" alt="CareBath Mobile Bathing & Professional Care logo" loading="lazy">
-     <span class="brand-name">CareBath</span>
-    </a>
-    <nav id="site-nav" class="nav-links canva-menu" aria-label="Section navigation">
+<!doctype html> <!--标准 HTML5 网页解析-->
+<html lang = "en"> <!--语言属性：英文-->
+ <head> <!--头部标签-->
+  <meta charset = "UTF-8"> <!--字符编码 UTF-8，正常显示中文、特殊符号-->
+  <meta name = "viewport" content = "width = device-width, initial-scale = 1.0"> <!--视口配置：页面宽度贴合设备宽度，初始缩放比 = 1.0-->
+  <meta name = "theme-color" content = "#f8f7f1"> <!--主色调-->
+  <title>More Than a Bath, It's Care.</title> <!--标签页标题-->
+  <meta name = "description" content = "CareBath proposes comfortable, private, non-medical bathing assistance at home within 20 km of PJ."> <!--企业描述-->
+  <link rel = "preconnect" href = "https://fonts.googleapis.com"> 
+  <link rel = "preconnect" href = "https://fonts.gstatic.com" crossorigin> <!--9-10行：建立 Google Font 域名、CDN 静态字体连接，减少字体加载延迟-->
+  <link rel = "stylesheet" href = "style.css"> <!--引入外部样式表 (见 repository)，控制整体布局、配色、动画样式-->
+  <link href = "https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet"> <!--引入 DM Sans/Manrope Google 字体字重-->
+  <script src = "https://cdn.jsdelivr.net/npm/lucide@0.577.0/dist/umd/lucide.min.js"></script> <!--引入 Lucide 图标库 UMD 脚本渲染页面-->
+ </head> <!--头部标签结束-->
+ <body> <!--页面主体-->
+  <div id = "progress" class = "canva-progress" aria-hidden = "true"></div> <!--顶部滚动进度条-->
+  <header id = "site-header" class = "site-header canva-header"> <!--定义网页页头-->
+   <div class = "wrap header-inner"> <!--页头创建居中限宽、控制页头内部布局容器-->
+    <a class = "brand canva-link" href = "#top" aria-label = "CareBath, back to top"> <!--品牌超链接：点击跳转到页面锚点位置 (回到顶部)，为屏幕阅读器提供无障碍说明-->
+     <img id="header-logo" class="brand-logo canva-image" src="Entrepreneurship.png" alt="CareBath Mobile Bathing & Professional Care logo" loading="lazy"> <!--插入品牌 logo 图片 (见 repository)、替代文本，采用懒加载延迟加载图片-->
+     <span class="brand-name">CareBath</span> <!--行内标签：显示品牌名称文本-->
+    </a> <!--收尾 19行开始的品牌链接标签-->
+    <nav id="site-nav" class="nav-links canva-menu" aria-label="Section navigation"> <!--创建主导航栏容器 for 页面区块跳转-->
      <a href="#about">Why CareBath</a>
      <a href="#purpose">Our purpose</a>
      <a href="#values">Values</a>
@@ -28,63 +28,63 @@
      <a href="#services">Services</a>
      <a href="#journey">How it works</a>
      <a href="#booking-demo">Bookings</a>
-     <a href="#pay-it-forward">Giving back</a>
-    </nav>
-    <button id="menu-toggle" class="menu-toggle canva-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav">
-     <i data-lucide="menu"></i>
-    </button>
-   </div>
-  </header>
-  <main id="top">
-   <section id="hero" class="hero canva-section" aria-labelledby="hero-title">
-    <div class="wrap hero-grid">
-     <div class="hero-copy reveal">
-      <span class="eyebrow">Care at home, with care in every detail</span>
-      <h1 id="hero-title">More Than a Bath, It's <span>Care</span>.</h1>
-      <p class="hero-lead canva-text">Comfortable, private, non-medical bathing and personal hygiene assistance in the familiarity of home.</p>
-      <div class="hero-pills">
-       <span class="pill canva-tag"><i data-lucide="home"></i> At-home assistance</span>
-       <span class="pill canva-tag"><i data-lucide="map-pin"></i> Within 20 km of PJ</span>
-      </div>
-     </div>
-     <div class="hero-visual reveal">
-      <div class="photo-shell">
-       <img id="hero-image" class="canva-image" src="https://images.pexels.com/photos/6916287/pexels-photo-6916287.jpeg" alt="Senior woman in white robe, sitting in armchair, gazing out window in cozy room." loading="lazy">
-      </div>
-      <div class="hero-note canva-card">
-       <span class="icon-bubble"><i data-lucide="heart-handshake"></i></span>
-       <span>Thoughtful support in a familiar space.</span>
-      </div>
-      <div class="float-drop" aria-hidden="true">
-       <i data-lucide="droplets"></i>
-      </div>
-     </div>
-    </div>
-   </section>
-   <section id="about" class="section why canva-section" aria-labelledby="about-title">
-    <div class="wrap why-grid">
-     <div class="why-intro reveal">
-      <span class="eyebrow">Who we are · Why CareBath</span>
-      <h2 id="about-title">A little help can make bathing feel more comfortable.</h2>
-      <p class="canva-text">CareBath brings personal bathing assistance and suitable equipment to the home, with attention to each person’s comfort, privacy and preferences.</p>
-      <span class="pill canva-tag"><i data-lucide="shield-check"></i> Non-medical personal care</span>
-     </div>
-     <div class="feature-grid">
-      <article class="feature canva-card reveal">
-       <span class="feature-icon"><i data-lucide="house"></i></span>
-       <h3>Care comes home</h3>
-       <p>Convenient support in a familiar environment, without travelling for a bath.</p>
-      </article>
-      <article class="feature canva-card reveal">
-       <span class="feature-icon"><i data-lucide="lock-keyhole"></i></span>
-       <h3>Privacy & Dignity</h3>
-       <p>Respectful assistance that puts personal boundaries and preferences first.</p>
-      </article>
-      <article class="feature canva-card reveal">
-       <span class="feature-icon"><i data-lucide="waves"></i></span>
-       <h3>Comfort in mind</h3>
-       <p>Assistance shaped around mobility needs and the effort of prolonged standing.</p>
-      </article>
+     <a href="#pay-it-forward">Giving back</a> <!--24-31行：导航链接项-->
+    </nav> <!--收尾 23行主导航容器-->
+    <button id="menu-toggle" class="menu-toggle canva-button" type="button" aria-label="Open menu" aria-expanded="false" aria-controls="site-nav"> <!--创建移动端菜单切换按钮-->
+     <i data-lucide="menu"></i> <!--图标占位标签，指定由 Lucide 图标库渲染-->
+    </button> <!--收尾 33行菜单切换按钮-->
+   </div> <!--收尾 18行页头内部包裹容器-->
+  </header> <!--收尾 17行页头容器-->
+  <main id="top"> <!--定义页面主内容区域-->
+   <section id="hero" class="hero canva-section" aria-labelledby="hero-title"> <!--创建首屏 Hero 区块，区块无障碍标题由下方元素提供-->
+    <div class="wrap hero-grid"> <!--创建居中限宽，使用网格布局容器-->
+     <div class="hero-copy reveal"> <!--创建首屏左侧文案容器-->
+      <span class="eyebrow">Care at home, with care in every detail</span> <!--显示主标题上方眉标文字-->
+      <h1 id="hero-title">More Than a Bath, It's <span>Care</span>.</h1> <!--页面主标题，"Care" 字单独包裹做颜色、字重、高亮样式区分-->
+      <p class="hero-lead canva-text">Comfortable, private, non-medical bathing and personal hygiene assistance in the familiarity of home.</p> <!--首屏导语段落-->
+      <div class="hero-pills"> <!--创建徽章胶囊容器-->
+       <span class="pill canva-tag"><i data-lucide="home"></i> At-home assistance</span> 
+       <span class="pill canva-tag"><i data-lucide="map-pin"></i> Within 20 km of PJ</span> <!--46-47 行2个胶囊：含 Lucide 图标、文字-->
+      </div> <!--收尾 45行标签容器-->
+     </div> <!--收尾 41行左侧文案容器-->
+     <div class="hero-visual reveal"> <!--创建首屏右侧视觉展示容器-->
+      <div class="photo-shell"> <!--创建图片外框容器：控制图片裁切、圆角、边框效果-->
+       <img id="hero-image" class="canva-image" src="https://images.pexels.com/photos/6916287/pexels-photo-6916287.jpeg" alt="Senior woman in white robe, sitting in armchair, gazing out window in cozy room." loading="lazy"> <!--插入首屏主视觉图片，图片来源：Pexels 外链-->
+      </div> <!--收尾 51行图片外框容器-->
+      <div class="hero-note canva-card"> <!--创建首屏视觉区悬浮卡片容器-->
+       <span class="icon-bubble"><i data-lucide="heart-handshake"></i></span> <!--创建图标气泡容器：含 Lucide 图标-->
+       <span>Thoughtful support in a familiar space.</span> <!--显示卡片内文字说明-->
+      </div> <!--收尾 54行卡片容器-->
+      <div class="float-drop" aria-hidden="true"> <!--创建漂浮装饰元素容器 (对屏幕阅读器隐藏)-->
+       <i data-lucide="droplets"></i> <!--装饰容器内放置 Lucide 图标-->
+      </div> <!--收尾 58行容器-->
+     </div> <!--收尾 50行容器-->
+    </div> <!--收尾 40行容器-->
+   </section> <!--收尾 39行区块-->
+   <section id="about" class="section why canva-section" aria-labelledby="about-title"> <!--定义区块，关联标题作为无障碍名称-->
+    <div class="wrap why-grid"> <!--创建居中限宽、网格布局包裹容器-->
+     <div class="why-intro reveal"> <!--创建介绍说明列容器-->
+      <span class="eyebrow">Who we are · Why CareBath</span> <!--显示区块眉标文本-->
+      <h2 id="about-title">A little help can make bathing feel more comfortable.</h2> <!--创建区块二级标题 + 内容-->
+      <p class="canva-text">CareBath brings personal bathing assistance and suitable equipment to the home, with attention to each person’s comfort, privacy and preferences.</p> <!--创建说明段落-->
+      <span class="pill canva-tag"><i data-lucide="shield-check"></i> Non-medical personal care</span> <!--创建胶囊标签：含 Lucide 图标 + 文字-->
+     </div> <!--收尾 66行列容器-->
+     <div class="feature-grid"> <!--创建右侧特性卡片网格容器-->
+      <article class="feature canva-card reveal"> <!--创建第一张卡片-->
+       <span class="feature-icon"><i data-lucide="house"></i></span> <!--创建特性图标容器 + Lucide 图标-->
+       <h3>Care comes home</h3> <!--卡片小标题-->
+       <p>Convenient support in a familiar environment, without travelling for a bath.</p> <!--卡片说明段落-->
+      </article> <!--收尾 73行第一张特性卡片-->
+      <article class="feature canva-card reveal"> <!--第二张特性卡片-->
+       <span class="feature-icon"><i data-lucide="lock-keyhole"></i></span> <!--图标-->
+       <h3>Privacy & Dignity</h3> <!--小标题-->
+       <p>Respectful assistance that puts personal boundaries and preferences first.</p> <!--说明段落-->
+      </article> <!--收尾第二张卡片-->
+      <article class="feature canva-card reveal"> <!--第三张卡片-->
+       <span class="feature-icon"><i data-lucide="waves"></i></span> <!--图标-->
+       <h3>Comfort in mind</h3> <!--小标题-->
+       <p>Assistance shaped around mobility needs and the effort of prolonged standing.</p> <!--段落-->
+      </article> <!--收尾-->
       <article class="feature canva-card reveal">
        <span class="feature-icon"><i data-lucide="shield"></i></span>
        <h3>Safety-minded arrangements</h3>
@@ -99,43 +99,43 @@
        <span class="feature-icon"><i data-lucide="users"></i></span>
        <h3>Support for families</h3>
        <p>Helps ease the time and physical effort involved in family caregiving.</p>
-      </article>
-     </div>
-    </div>
-   </section>
-   <section id="purpose" class="section mission canva-section" aria-labelledby="purpose-title">
-    <div class="wrap">
-     <div class="section-head reveal">
-      <span class="eyebrow">Our purpose</span>
-      <h2 id="purpose-title">Care that starts with the person.</h2>
-     </div>
-     <div class="mission-grid">
-      <article class="statement canva-card reveal">
-       <span class="num">01 / PURPOSE</span>
-       <h3>Proposed mission</h3>
-       <p>To make everyday bathing more comfortable and dignified through respectful, non-medical assistance at home.</p>
-      </article>
+      </article> <!--88-102行：第 4-6 张卡片以此类推-->
+     </div> <!--收尾 72行网格容器-->
+    </div> <!--收尾 65行包裹容器-->
+   </section> <!--收尾 64行区块-->
+   <section id="purpose" class="section mission canva-section" aria-labelledby="purpose-title"> <!--创建区块-->
+    <div class="wrap"> <!--包裹容器-->
+     <div class="section-head reveal"> <!--区块标题容器-->
+      <span class="eyebrow">Our purpose</span> <!--区块眉标文本-->
+      <h2 id="purpose-title">Care that starts with the person.</h2> <!--二级标题-->
+     </div> <!--收尾 108行容器-->
+     <div class="mission-grid"> <!--创建网格布局容器-->
+      <article class="statement canva-card reveal"> <!--创建卡片-->
+       <span class="num">01 / PURPOSE</span> <!--显示编号类别标签-->
+       <h3>Proposed mission</h3> <!--创建小标题-->
+       <p>To make everyday bathing more comfortable and dignified through respectful, non-medical assistance at home.</p> <!--创建段落-->
+      </article> <!--收尾 113行卡片-->
       <article class="statement canva-card reveal">
        <span class="num">02 / POSSIBILITY</span>
        <h3>Proposed vision</h3>
        <p>A community where people who need a little help with bathing—and the families who care for them—feel supported.</p>
-      </article>
-     </div>
-    </div>
-   </section>
-   <section id="values" class="section values canva-section" aria-labelledby="values-title">
-    <div class="wrap">
-     <div class="section-head reveal">
-      <span class="eyebrow">What guides us</span>
-      <h2 id="values-title">The small things matter.</h2>
-      <p>Simple principles for a deeply personal part of everyday life.</p>
-     </div>
-     <div class="values-grid">
-      <article class="value reveal">
-       <i data-lucide="lock-keyhole"></i>
-       <h3>Dignity & Privacy</h3>
-       <p>Respect for each person’s space and choices.</p>
-      </article>
+      </article> <!--118-122行 以此类推-->
+     </div> <!--收尾 112行布局容器-->
+    </div> <!--收尾 107行包裹容器-->
+   </section> <!--收尾 106行区块-->
+   <section id="values" class="section values canva-section" aria-labelledby="values-title"> <!--新区快，关联标题-->
+    <div class="wrap"> <!--新包裹容器-->
+     <div class="section-head reveal"> <!--新标题容器-->
+      <span class="eyebrow">What guides us</span> <!--新区块眉标文本-->
+      <h2 id="values-title">The small things matter.</h2> <!--二级标题-->
+      <p>Simple principles for a deeply personal part of everyday life.</p> <!--导语段落-->
+     </div> <!--收尾 128行容器-->
+     <div class="values-grid"> <!--新网格容器-->
+      <article class="value reveal"> <!--新卡片-->
+       <i data-lucide="lock-keyhole"></i> <!--图标-->
+       <h3>Dignity & Privacy</h3> <!--卡片小标题-->
+       <p>Respect for each person’s space and choices.</p> <!--卡片说明段落-->
+      </article> <!--收尾 134行卡片-->
       <article class="value reveal">
        <i data-lucide="heart"></i>
        <h3>Compassion</h3>
@@ -165,24 +165,24 @@
        <i data-lucide="sprout"></i>
        <h3>Community responsibility</h3>
        <p>Looking for thoughtful ways to extend care.</p>
-      </article>
-     </div>
-    </div>
-   </section>
-   <section id="audience" class="section audience canva-section" aria-labelledby="audience-title">
-    <div class="wrap">
-     <div class="section-head reveal">
-      <span class="eyebrow">Who we serve</span>
-      <h2 id="audience-title">For individuals and the people beside them.</h2>
-     </div>
-     <div class="audience-grid">
-      <article class="audience-card canva-card reveal">
-       <div class="card-top">
-        <i data-lucide="user-round"></i><span>PRIMARY</span>
-       </div>
-       <h3>Older adults, 60+</h3>
-       <p>People experiencing age-related weakness, balance difficulties, or difficulty standing for long periods while bathing.</p>
-      </article>
+      </article> <!--139-168行：以此类推-->
+     </div> <!--收尾 133行容器-->
+    </div> <!--收尾 127行容器-->
+   </section> <!--收尾 126行区块-->
+   <section id="audience" class="section audience canva-section" aria-labelledby="audience-title"> <!--新区快-->
+    <div class="wrap"> <!--包裹容膝-->
+     <div class="section-head reveal"> <!--标题容器-->
+      <span class="eyebrow">Who we serve</span> <!--眉标文本-->
+      <h2 id="audience-title">For individuals and the people beside them.</h2> <!--二级标题-->
+     </div> <!--收尾 174行容器-->
+     <div class="audience-grid"> <!--网格容器-->
+      <article class="audience-card canva-card reveal"> <!--卡片1-->
+       <div class="card-top"> <!--信息行容器-->
+        <i data-lucide="user-round"></i><span>PRIMARY</span> <!--图标 + 标签-->
+       </div> <!--收尾 180行容器-->
+       <h3>Older adults, 60+</h3> <!--卡片1小标题-->
+       <p>People experiencing age-related weakness, balance difficulties, or difficulty standing for long periods while bathing.</p> <!--卡片1说明段落-->
+      </article> <!--收尾 179行卡片1-->
       <article class="audience-card canva-card reveal">
        <div class="card-top">
         <i data-lucide="accessibility"></i><span>SECONDARY</span>
@@ -196,29 +196,29 @@
        </div>
        <h3>Those arranging care</h3>
        <p>Adult children, spouses and caregivers who may arrange or pay for bathing support for someone they love.</p>
-      </article>
-     </div>
-    </div>
-   </section>
-   <section id="services" class="section services canva-section" aria-labelledby="services-title">
-    <div class="wrap services-layout">
-     <div class="services-copy reveal">
-      <span class="eyebrow">Services & proposed prices</span>
-      <h2 id="services-title">Straightforward help, thoughtfully delivered.</h2>
-      <p>Two proposed home-bathing options, with assistance matched to the person and the home setting.</p>
-      <span class="pill canva-tag"><i data-lucide="repeat-2"></i> Repeat and family-paid bookings</span>
-     </div>
-     <div class="service-list">
-      <article class="service-card canva-card reveal">
-       <span class="service-icon"><i data-lucide="shower-head"></i></span>
-       <div>
-        <h3>Shower Bathing</h3>
-        <p>Personal assistance with a shower at home.</p>
-       </div>
-       <div class="price">
-        <strong>RM120</strong><small>proposed / session</small>
-       </div>
-      </article>
+      </article> <!--186-199行：以此类推-->
+     </div> <!--收尾 178行容器-->
+    </div> <!--收尾 173行容器-->
+   </section> <!--收尾 172行区块-->
+   <section id="services" class="section services canva-section" aria-labelledby="services-title"> <!--新区快-->
+    <div class="wrap services-layout"> <!--包裹容器-->
+     <div class="services-copy reveal"> <!--左侧文案容器-->
+      <span class="eyebrow">Services & proposed prices</span> <!--眉标文本-->
+      <h2 id="services-title">Straightforward help, thoughtfully delivered.</h2> <!--二级标题-->
+      <p>Two proposed home-bathing options, with assistance matched to the person and the home setting.</p> <!--说明段落-->
+      <span class="pill canva-tag"><i data-lucide="repeat-2"></i> Repeat and family-paid bookings</span> <!--胶囊标签-->
+     </div> <!--收尾 205行容器-->
+     <div class="service-list"> <!--列表容器-->
+      <article class="service-card canva-card reveal"> <!--卡片1-->
+       <span class="service-icon"><i data-lucide="shower-head"></i></span> <!--图标容器-->
+       <div> <!--文案容器-->
+        <h3>Shower Bathing</h3> <!--卡片1小标题-->
+        <p>Personal assistance with a shower at home.</p> <!--卡片1说明段落-->
+       </div> <!--收尾 214行容器-->
+       <div class="price"> <!--价格容器-->
+        <strong>RM120</strong><small>proposed / session</small> <!--突出显示标注-->
+       </div> <!--收尾 218行容器-->
+      </article> <!--收尾 212行卡片1-->
       <article class="service-card canva-card reveal">
        <span class="service-icon"><i data-lucide="bath"></i></span>
        <div>
@@ -228,120 +228,112 @@
        <div class="price">
         <strong>RM150</strong><small>proposed / session</small>
        </div>
-      </article>
-      <p class="service-footnote canva-text">CareBath is not a medical, nursing, wound-care or clinical service. We only accept needs within the team’s capabilities. Any multi-session packages are proposed and subject to launch.</p>
-     </div>
-    </div>
-   </section>
-   <section id="walkthrough" class="section walkthrough canva-section" aria-labelledby="walkthrough-title">
-    <div class="wrap walkthrough-grid">
-     <div class="walkthrough-copy reveal">
-      <span class="eyebrow">Service walkthrough</span>
-      <h2 id="walkthrough-title">How care looks at home.</h2>
-      <p>See how our team approaches comfort, privacy, and unhurried home bathing support within 20 km of PJ.</p>
-      <span class="pill canva-tag"><i data-lucide="play-circle"></i> Non-medical home walkthrough</span>
-     </div>
-     <div class="video-card canva-card reveal">
-      <div class="video-frame">
+      </article> <!--222-231行：以此类推-->
+      <p class="service-footnote canva-text">CareBath is not a medical, nursing, wound-care or clinical service. We only accept needs within the team’s capabilities. Any multi-session packages are proposed and subject to launch.</p> <!--注脚段落-->
+     </div> <!--收尾 211行容器-->
+    </div> <!--收尾 204行容器-->
+   </section> <!--收尾 203行区块-->
+   <section id="walkthrough" class="section walkthrough canva-section" aria-labelledby="walkthrough-title"> <!--新区快-->
+    <div class="wrap walkthrough-grid"> <!--包裹容器-->
+     <div class="walkthrough-copy reveal"> <!--左侧文案容器-->
+      <span class="eyebrow">Service walkthrough</span> <!--眉标文本-->
+      <h2 id="walkthrough-title">How care looks at home.</h2> <!--二级标题-->
+      <p>See how our team approaches comfort, privacy, and unhurried home bathing support within 20 km of PJ.</p> <!--说明段落-->
+      <span class="pill canva-tag"><i data-lucide="play-circle"></i> Non-medical home walkthrough</span> <!--胶囊标签-->
+     </div> <!--收尾 238行容器-->
+     <div class="video-card canva-card reveal"> <!--右侧视频卡片容器-->
+      <div class="video-frame"> <!--视频外框容器-->
        <iframe
-        src="https://www.youtube.com/embed/2LkARLSFKoU"
+        src="https://www.youtube.com/embed/2LkARLSFKoU" 
         title="CareBath home bathing service demonstration"
         loading="lazy"
         allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
-        allowfullscreen>
-       </iframe>
-      </div>
-     </div>
-    </div>
-   </section>
-   <section id="booking-demo" class="section booking-demo canva-section" aria-labelledby="booking-demo-title">
-    <div class="wrap">
-     <div class="section-head reveal">
-      <span class="eyebrow">Booking UI prototype</span>
-      <h2 id="booking-demo-title">Request a home bathing session.</h2>
-      <p>Interactive assignment booking interface illustrating proposed options, PJ coverage, and non-medical care scope.</p>
-     </div>
-
-     <div class="demo-workspace single-flow reveal">
-      <div class="demo-panel canva-card">
-       <div class="panel-head">
-        <span class="panel-tag">Customer Booking Form</span>
-        <h3>Session details</h3>
-       </div>
-
-       <form id="booking-form" class="booking-form">
-        <div class="field-row">
-         <label for="client-name">Care recipient / contact name</label>
-         <input id="client-name" name="clientName" type="text" placeholder="e.g., Madam Tan (via daughter Mei)" required>
-        </div>
-
-        <div class="field-grid-2">
-         <div class="field-row">
-          <label for="service-type">Proposed service</label>
-          <select id="service-type" name="serviceType">
-           <option value="Shower Bathing" data-price="120">Shower Bathing — RM120 / session</option>
-           <option value="Immersion Bathing" data-price="150">Immersion Bathing — RM150 / session</option>
-          </select>
-         </div>
-
-         <div class="field-row">
-          <label for="distance-km">Location relative to PJ</label>
-          <select id="distance-km" name="distanceKm">
-           <option value="Within 20 km of PJ">Within 20 km of PJ</option>
-           <option value="Beyond 20 km of PJ">Beyond 20 km of PJ</option>
-          </select>
-         </div>
-        </div>
-
-        <div class="field-row">
-         <label for="care-scope">Care & mobility profile</label>
-         <select id="care-scope" name="careScope">
-          <option value="Non-medical bathing & balance/standing support">Non-medical bathing & balance/standing support</option>
-          <option value="Mild mobility limitation (uses aid / seated option)">Mild mobility limitation (uses aid / seated option)</option>
-          <option value="Wound care / nursing / clinical medical care">Wound care / nursing / clinical medical care</option>
-         </select>
-        </div>
-
-        <div class="field-row">
-         <label for="preferred-slot">Preferred day & time window</label>
-         <input id="preferred-slot" name="preferredSlot" type="text" placeholder="e.g., Saturday, 9:30 AM – 11:00 AM">
-        </div>
-
-        <label class="checkbox-row">
-         <input id="pay-forward-opt" type="checkbox">
-         <span>Include optional +RM10 Pay-It-Forward add-on (proposed)</span>
-        </label>
-
-        <button type="submit" class="btn-primary canva-button">Preview booking request</button>
-       </form>
-      </div>
-
-      <div class="demo-panel summary-panel canva-card" aria-live="polite">
-       <div class="panel-head">
-        <span class="panel-tag manager-tag">Request Summary</span>
-        <h3>Booking preview</h3>
-       </div>
-
-       <div id="booking-summary" class="summary-content">
-        <p class="summary-placeholder">Fill in and submit the form to generate a sample booking summary for your presentation.</p>
-       </div>
-      </div>
-     </div>
-    </div>
-   </section>
-   <section id="journey" class="section journey canva-section" aria-labelledby="journey-title">
-    <div class="wrap">
-     <div class="section-head reveal">
-      <span class="eyebrow">A simple service journey</span>
-      <h2 id="journey-title">A considered approach, step by step.</h2>
-      <p>Suitability comes before arrangements, so expectations are clear for everyone involved.</p>
-     </div>
-     <div class="steps">
-      <article class="step reveal">
-       <span class="step-number">01</span>
-       <h3>Understand the need</h3>
-       <p>Learn about the person’s bathing preferences and everyday mobility.</p>
-      </article>
+        allowfullscreen> 
+        <!--嵌入内联框架标签 Youtube 视频 (YouTube 嵌入式播放链接，视频ID:2LkARLSFKoU)-->
+        <!--无障碍标题 + 延迟加载属性 + 允许嵌入视频使用浏览器/全屏播放权限策略-->
+       </iframe> <!--收尾 246行标签-->
+      </div> <!--收尾 245行容器-->
+     </div> <!--收尾 244行容器-->
+    </div> <!--收尾 237行容器-->
+   </section> <!--收尾 236行区块-->
+   <section id="booking-demo" class="section booking-demo canva-section" aria-labelledby="booking-demo-title"> <!--新区快-->
+    <div class="wrap"> <!--包裹容器-->
+     <div class="section-head reveal"> <!--标题容器-->
+      <span class="eyebrow">Booking UI prototype</span> <!--眉标文本-->
+      <h2 id="booking-demo-title">Request a home bathing session.</h2> <!--二级标题-->
+      <p>Interactive assignment booking interface illustrating proposed options, PJ coverage, and non-medical care scope.</p> <!--说明段落-->
+     </div> <!--收尾 261行容器-->
+     <div class="demo-workspace single-flow reveal"> <!--演示工作区容器-->
+      <div class="demo-panel canva-card"> <!--演示面板卡片容器-->
+       <div class="panel-head"> <!--面板头部容器-->
+        <span class="panel-tag">Customer Booking Form</span> <!--面板标签-->
+        <h3>Session details</h3> <!--面板小标题-->
+       </div> <!--收尾 268行容器-->
+       <form id="booking-form" class="booking-form"> <!--预约表单-->
+        <div class="field-row"> <!--表单单行字段容器-->
+         <label for="client-name">Care recipient / contact name</label> <!--输入框标签-->
+         <input id="client-name" name="clientName" type="text" placeholder="e.g., Madam Tan (via daughter Mei)" required> <!--单行文本输入框-->
+        </div> <!--收尾 273行容器-->
+        <div class="field-grid-2"> <!--网格字段容器-->
+         <div class="field-row"> <!--字段行容器-->
+          <label for="service-type">Proposed service</label> <!--下拉框标签-->
+          <select id="service-type" name="serviceType"> <!--下拉选择框-->
+           <option value="Shower Bathing" data-price="120">Shower Bathing — RM120 / session</option> <!--第一个下拉选项-->
+           <option value="Immersion Bathing" data-price="150">Immersion Bathing — RM150 / session</option> <!--第二个下拉选项-->
+          </select> <!--收尾 283下拉选择框-->
+         </div> <!--收尾 278行容器-->
+         <div class="field-row"> <!--网格容器第二列新单行字段容器-->
+          <label for="distance-km">Location relative to PJ</label> <!--下拉框标签-->
+          <select id="distance-km" name="distanceKm"> <!--下拉选择框-->
+           <option value="Within 20 km of PJ">Within 20 km of PJ</option> <!--第一个选项-->
+           <option value="Beyond 20 km of PJ">Beyond 20 km of PJ</option> <!--第二个选项-->
+          </select> <!--收尾 287行选择框-->
+         </div> <!--收尾 285行容器-->
+        </div> <!--收尾 277行容器-->
+        <div class="field-row"> <!--新单行字段容器-->
+         <label for="care-scope">Care & mobility profile</label> <!--新下拉框标签-->
+         <select id="care-scope" name="careScope"> <!--新下拉选择框-->
+          <option value="Non-medical bathing & balance/standing support">Non-medical bathing & balance/standing support</option> <!--第一个选项-->
+          <option value="Mild mobility limitation (uses aid / seated option)">Mild mobility limitation (uses aid / seated option)</option> <!--第二个选项-->
+          <option value="Wound care / nursing / clinical medical care">Wound care / nursing / clinical medical care</option> <!--第三个选项-->
+         </select> <!--收尾 295行下拉选择框-->
+        </div> <!--收尾 293行容器-->
+        <div class="field-row"> <!--新单行字段容器-->
+         <label for="preferred-slot">Preferred day & time window</label> <!--输入框标签-->
+         <input id="preferred-slot" name="preferredSlot" type="text" placeholder="e.g., Saturday, 9:30 AM – 11:00 AM"> <!--单行文本输入框-->
+        </div> <!--收尾 301行容器-->
+        <label class="checkbox-row"> <!--新勾选框行标签-->
+         <input id="pay-forward-opt" type="checkbox"> <!--新复选框-->
+         <span>Include optional +RM10 Pay-It-Forward add-on (proposed)</span> <!--勾选框说明文本-->
+        </label> <!--收尾 305行标签-->
+        <button type="submit" class="btn-primary canva-button">Preview booking request</button> <!--表单提交按钮-->
+       </form> <!--收尾 274行表单-->
+      </div> <!--收尾 267行容器-->
+      <div class="demo-panel summary-panel canva-card" aria-live="polite"> <!--右侧预约预览面板容器-->
+       <div class="panel-head"> <!--预览面板头部容器-->
+        <span class="panel-tag manager-tag">Request Summary</span> <!--显示预览面板标签-->
+        <h3>Booking preview</h3> <!--预览面板小标题-->
+       </div> <!--收尾 313行容器-->
+       <div id="booking-summary" class="summary-content"> <!--预约预览内容容器-->
+        <p class="summary-placeholder">Fill in and submit the form to generate a sample booking summary for your presentation.</p> <!--表单未提交显示占位提示段落 (示例预约摘要)-->
+       </div> <!--收尾 317行容器-->
+      </div> <!--收尾 312行容器-->
+     </div> <!--收尾 267行容器-->
+    </div> <!--收尾 260行容器-->
+   </section> <!--收尾 257行区块-->
+   <section id="journey" class="section journey canva-section" aria-labelledby="journey-title"> <!--新区快-->
+    <div class="wrap"> <!--包裹容器-->
+     <div class="section-head reveal"> <!--标题容器-->
+      <span class="eyebrow">A simple service journey</span> <!--眉标文本-->
+      <h2 id="journey-title">A considered approach, step by step.</h2> <!--二级标题-->
+      <p>Suitability comes before arrangements, so expectations are clear for everyone involved.</p> <!--说明段落-->
+     </div> <!--收尾 326行容器-->
+     <div class="steps"> <!--卡片容器-->
+      <article class="step reveal"> <!--卡片1-->
+       <span class="step-number">01</span> <!--编号1-->
+       <h3>Understand the need</h3> <!--小标题-->
+       <p>Learn about the person’s bathing preferences and everyday mobility.</p> <!--说明段落-->
+      </article> <!--收尾 332行卡片1-->
       <article class="step reveal">
        <span class="step-number">02</span>
        <h3>Confirm suitability</h3>
@@ -361,69 +353,69 @@
        <span class="step-number">05</span>
        <h3>Follow up</h3>
        <p>Check how the experience felt and note any preferences for next time.</p>
-      </article>
-     </div>
-    </div>
-   </section>
-   <section id="pay-it-forward" class="section forward canva-section" aria-labelledby="forward-title">
-    <div class="wrap forward-grid">
-     <div class="forward-copy reveal">
-      <span class="eyebrow">A community-care idea</span>
-      <div class="status-row">
-       <span>PROPOSED PROGRAMME</span><span>SUBJECT TO LAUNCH</span>
-      </div>
-      <h2 id="forward-title">Pay-It-Forward Bath.</h2>
-      <p>If launched, families may choose to add RM10 when paying. Every RM120 collected through these add-ons would fund one free bath for a B40 elderly person living alone.</p>
-      <p class="disclaimer">This illustrates a proposed funding mechanism, not an active or guaranteed programme. Any sponsored care would depend on launch arrangements and eligibility.</p>
-     </div>
-     <div id="mechanism" class="mechanism canva-card reveal" aria-label="Proposed programme illustration: twelve RM10 add-ons equal RM120, intended to fund one free bath">
-      <p class="mechanism-label">How the proposed idea adds up</p>
-      <div class="mechanism-row">
-       <div>
-        <div class="mechanism-figure coral">
-         RM<span id="addon-counter">10</span>
-        </div>
-        <p class="mechanism-caption">optional family add-on</p>
-       </div>
-       <span class="mechanism-arrow" aria-hidden="true"><i data-lucide="arrow-right"></i></span>
-       <div>
-        <div class="mechanism-figure">
-         RM<span id="total-counter">120</span>
-        </div>
-        <p class="mechanism-caption">collected target</p>
-       </div>
-      </div>
-      <div class="meter canva-progress" aria-hidden="true">
-       <div class="meter-fill"></div>
-      </div>
-      <div class="meter-note">
-       <span>12 × RM10 add-ons</span><span>= RM120</span>
-      </div>
-      <div class="outcome">
-       <i data-lucide="heart"></i><span>Proposed outcome: one free bath for an eligible B40 elderly person living alone.</span>
-      </div>
-     </div>
-    </div>
-   </section>
-  </main>
-  <footer class="footer canva-footer">
-   <div class="wrap footer-inner">
-    <div class="footer-brand-group">
-     <a class="brand canva-link" href="#top" aria-label="CareBath, back to top">
-      <img id="footer-carebath-logo" class="brand-logo footer-logo canva-image" src="Entrepreneurship.png" alt="CareBath logo — Mobile Bathing & Professional Care" loading="lazy">
-      <span class="brand-name">CareBath</span>
-     </a>
-     <p>More Than a Bath, It's Care. · Non-medical home-based assistance</p>
-    </div>
-    <div class="footer-socials" aria-label="Contact CareBath on social media">
-     <span class="footer-social-label">Contact & socials</span>
-     <div class="social-links">
-      <a class="social-btn" href="https://api.whatsapp.com/send/?phone=0124212065&text&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer" aria-label="Contact CareBath on WhatsApp" title="WhatsApp">
-       <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path>
-       </svg>
-      </a>
-      <a class="social-btn" href="https://www.instagram.com/carebathcareforyou/" target="_blank" rel="noopener noreferrer" aria-label="Visit CareBath on Instagram" title="Instagram">
+      </article> <!--337-356行：以此类推-->
+     </div> <!--收尾 331行容器-->
+    </div> <!--收尾 325行容器-->
+   </section> <!--收尾 324行区块-->
+   <section id="pay-it-forward" class="section forward canva-section" aria-labelledby="forward-title"> <!--新区快-->
+    <div class="wrap forward-grid"> <!--包裹容器-->
+     <div class="forward-copy reveal"> <!--左侧文案容器-->
+      <span class="eyebrow">A community-care idea</span> <!--眉标文本-->
+      <div class="status-row"> <!--状态标签容器-->
+       <span>PROPOSED PROGRAMME</span><span>SUBJECT TO LAUNCH</span> <!--同行两个状态标签-->
+      </div> <!--收尾 364行标签-->
+      <h2 id="forward-title">Pay-It-Forward Bath.</h2> <!--二级标题-->
+      <p>If launched, families may choose to add RM10 when paying. Every RM120 collected through these add-ons would fund one free bath for a B40 elderly person living alone.</p> <!--说明段落-->
+      <p class="disclaimer">This illustrates a proposed funding mechanism, not an active or guaranteed programme. Any sponsored care would depend on launch arrangements and eligibility.</p> <!--免责声明-->
+     </div> <!--收尾 362行容器-->
+     <div id="mechanism" class="mechanism canva-card reveal" aria-label="Proposed programme illustration: twelve RM10 add-ons equal RM120, intended to fund one free bath"> <!--右侧筹资演示卡片容器-->
+      <p class="mechanism-label">How the proposed idea adds up</p> <!--小标签段落-->
+      <div class="mechanism-row"> <!--机制数值横向排列容器-->
+       <div> <!--第一列单笔加项金额外层包装容器-->
+        <div class="mechanism-figure coral"> <!--珊瑚色调强调数字容器-->
+         RM<span id="addon-counter">10</span> <!--货币单位 + 金额-->
+        </div> <!--收尾 375行容器-->
+        <p class="mechanism-caption">optional family add-on</p> <!--第一列说明-->
+       </div> <!--收尾 374行容器-->
+       <span class="mechanism-arrow" aria-hidden="true"><i data-lucide="arrow-right"></i></span> <!--向右箭头容器-->
+       <div> <!--第三列累计筹资目标外层包装容器-->
+        <div class="mechanism-figure"> <!--累计目标容器-->
+         RM<span id="total-counter">120</span> <!--货币单位 + 目标金额 (后续脚本滚动触发对计数器做动画)-->
+        </div> <!--收尾 382行容器-->
+        <p class="mechanism-caption">collected target</p> <!--第三列说明-->
+       </div> <!--收尾 381行容器-->
+      </div> <!--收尾 373行容器-->
+      <div class="meter canva-progress" aria-hidden="true"> <!--进度条外框容器-->
+       <div class="meter-fill"></div> <!--进度条填充元素 (累计筹资进度视觉呈现)-->
+      </div> <!--收尾 388行容器-->
+      <div class="meter-note"> <!--进度条说明容器-->
+       <span>12 × RM10 add-ons</span><span>= RM120</span> <!--同行放置2个行内元素 (左侧：12笔 RM 10加项；右侧：= RM 120)-->
+      </div> <!--收尾 391行容器-->
+      <div class="outcome"> <!--拟定公益成果说明容器-->
+       <i data-lucide="heart"></i><span>Proposed outcome: one free bath for an eligible B40 elderly person living alone.</span> <!--同行放置图标 + 文字-->
+      </div> <!--收尾 394行容器-->
+     </div> <!--收尾 371行容器-->
+    </div> <!--收尾 361行容器-->
+   </section> <!--收尾 360行区块-->
+  </main> <!--收尾 38行页面主内容容器-->
+  <footer class="footer canva-footer"> <!--页面页脚容器-->
+   <div class="wrap footer-inner"> <!--包裹容器-->
+    <div class="footer-brand-group"> <!--左侧品牌信息信息组容器-->
+     <a class="brand canva-link" href="#top" aria-label="CareBath, back to top"> <!--品牌跳转链接 (返回顶部) + 无障碍说明-->
+      <img id="footer-carebath-logo" class="brand-logo footer-logo canva-image" src="Entrepreneurship.png" alt="CareBath logo — Mobile Bathing & Professional Care" loading="lazy"> <!--品牌 logo (延迟加载)-->
+      <span class="brand-name">CareBath</span> <!--品牌名称文本-->
+     </a> <!--收尾 404行标签-->
+     <p>More Than a Bath, It's Care. · Non-medical home-based assistance</p> <!--页脚说明段落：品牌标语 + 服务定位-->
+    </div> <!--收尾 403行容器-->
+    <div class="footer-socials" aria-label="Contact CareBath on social media"> <!--页脚右侧社媒/联络方式容器-->
+     <span class="footer-social-label">Contact & socials</span> <!--显示区域标题标签-->
+     <div class="social-links"> <!--社媒按钮组容器-->
+      <a class="social-btn" href="https://api.whatsapp.com/send/?phone=0124212065&text&type=phone_number&app_absent=0" target="_blank" rel="noopener noreferrer" aria-label="Contact CareBath on WhatsApp" title="WhatsApp"> <!--Whatsapp 超链接-->
+       <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"> <!--绘制图标矢量图形-->
+        <path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"></path> <!--绘制聊天气泡形状轮廓-->
+       </svg> <!--收尾 415行 path 路径标签-->
+      </a> <!--收尾 414行图标标签-->
+      <a class="social-btn" href="https://www.instagram.com/carebathcareforyou/" target="_blank" rel="noopener noreferrer" aria-label="Visit CareBath on Instagram" title="Instagram"> <!--收尾 413行 Whatsapp 超链接-->
        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
         <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"></path>
@@ -434,98 +426,108 @@
        <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
         <path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"></path>
        </svg>
-      </a>
-     </div>
-    </div>
-   </div>
-  </footer>
-  <script>
-   lucide.createIcons();
-   const menuButton=document.getElementById('menu-toggle');
-   const menu=document.getElementById('site-nav');
-   menuButton.addEventListener('click',()=>{
-     const open=menu.classList.toggle('open');
-     menuButton.setAttribute('aria-expanded',String(open));
-     menuButton.setAttribute('aria-label',open?'Close menu':'Open menu');
-     menuButton.innerHTML='<i data-lucide="'+(open?'x':'menu')+'"></i>';
-     lucide.createIcons();
-   });
-   menu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{
-     menu.classList.remove('open');
-     menuButton.setAttribute('aria-expanded','false');
-     menuButton.setAttribute('aria-label','Open menu');
-     menuButton.innerHTML='<i data-lucide="menu"></i>';
-     lucide.createIcons();
-   }));
-   const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-   const reveals=document.querySelectorAll('.reveal');
-   if(reduced){
-     reveals.forEach(el=>el.classList.add('visible'));
-   }else{
-     const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{
-       if(entry.isIntersecting){
-         entry.target.classList.add('visible');
-         revealObserver.unobserve(entry.target);
-       }
-     }),{threshold:.12});
-     reveals.forEach(el=>revealObserver.observe(el));
-   }
-   const mechanism=document.getElementById('mechanism');
-   let counted=false;
-   const mechanismObserver=new IntersectionObserver(entries=>{
-     if(!entries[0].isIntersecting||counted)return;
-     counted=true;
-     mechanism.classList.add('is-active');
-     if(!reduced){
-       const total=document.getElementById('total-counter'),duration=1400,start=performance.now();
-       total.textContent='0';
-       function tick(now){
-         const t=Math.min((now-start)/duration,1);
-         total.textContent=String(Math.round(120*(1-Math.pow(1-t,3))));
-         if(t<1)requestAnimationFrame(tick);
-       }
-       requestAnimationFrame(tick);
-     }
-     mechanismObserver.disconnect();
-   },{threshold:.4});
-   mechanismObserver.observe(mechanism);
-   const links=[...menu.querySelectorAll('a')];
-   const sections=links.map(a=>document.querySelector(a.getAttribute('href')));
-   let scrollPending=false;
-   function updateScroll(){
-     const max=document.documentElement.scrollHeight-innerHeight;
-     document.getElementById('progress').style.width=(max>0?scrollY/max*100:0)+'%';
-     let current=-1;
-     sections.forEach((section,i)=>{if(section.getBoundingClientRect().top<=150)current=i;});
-     links.forEach((a,i)=>a.classList.toggle('active',i===current));
-     scrollPending=false;
-   }
-   const bookingFormEl = document.getElementById('booking-form');
-   const bookingSummaryEl = document.getElementById('booking-summary');
-
-   if (bookingFormEl && bookingSummaryEl) {
-     bookingFormEl.addEventListener('submit', e => {
-       e.preventDefault();
-       const name = document.getElementById('client-name').value.trim() || 'Sample Family Request';
-       const serviceSelect = document.getElementById('service-type');
-       const serviceName = serviceSelect.value;
-       const basePrice = Number(serviceSelect.selectedOptions[0]?.dataset.price || 120);
-       const distance = document.getElementById('distance-km').value;
-       const scope = document.getElementById('care-scope').value;
-       const slot = document.getElementById('preferred-slot').value.trim() || 'Flexible / To be arranged';
-       const addOn = document.getElementById('pay-forward-opt').checked;
-       const total = basePrice + (addOn ? 10 : 0);
-
-       const outOfScope =
-         scope.toLowerCase().includes('wound') ||
-         scope.toLowerCase().includes('clinical') ||
-         distance.toLowerCase().includes('beyond');
-
-       const noticeHtml = outOfScope
+      </a> <!--418-429行：以此类推-->
+     </div> <!--收尾 412行容器-->
+    </div> <!--收尾 410行容器-->
+   </div> <!--收尾 402行容器-->
+  </footer> <!--收尾 401行页脚容器-->
+  <script> //内联 Javascript 脚本
+   lucide.createIcons(); //调用 Lucide 图标库，扫描全部带 'data-lucide = “...”' 属性的元素渲染为 SVG 图标
+   const menuButton = document.getElementById('menu-toggle'); //找到移动端菜单按钮元素存入常量 "menuButton" (菜单按钮)
+   const menu = document.getElementById('site-nav'); //找到主导航菜单容器元素存入常量 "menu" (菜单)
+   menuButton.addEventListener('click',()=>{ //"menuButton" 和 点击监听器绑定 (点击按钮后执行代码)
+     const open = menu.classList.toggle('open'); //切换菜单的 'open' 样式类，返回切换后的 boolean 状态存入常量 "open" (展开)
+    //(平时没点菜单按钮默认收起，主导航菜单容器没有 open 类名，点击按钮后给导航菜单容器动态加上类名 .open，就会展开菜单，再点一次 toggle 就会删掉 open 收起菜单)
+     menuButton.setAttribute('aria-expanded',String(open)); //open 类名转换成 boolean 字符串 (true or false) 写入菜单按钮的 ‘aria-expanded’ (展开) 属性，同步无障碍展开状态
+     menuButton.setAttribute('aria-label',open?'Close menu':'Open menu'); //按菜单展开状态切换按钮无障碍标签：展开为 'Open menu' 反之亦然
+     menuButton.innerHTML='<i data-lucide="'+(open?'x':'menu')+'"></i>'; //替换菜单按钮内部 HTML：菜单展开放 <i data-lucide = "menu"></i>
+     lucide.createIcons(); //再次调用图标库把 443行加入的 HTML 转换为实际可见 SVG 图标
+   }); //收尾 438行点击监听器
+   menu.querySelectorAll('a').forEach(link=>link.addEventListener('click',()=>{ //找到菜单全部链接 <a> (link 指每个具体导航超链接) 逐个绑定点击，点击菜单项目后自动收起菜单滚动到对应区块
+     menu.classList.remove('open'); //移除菜单的 .open，收起菜单
+     menuButton.setAttribute('aria-expanded','false'); //菜单按钮展开属性设为 false
+     menuButton.setAttribute('aria-label','Open menu'); //菜单按钮的 'aria-label' (区块名字) 属性恢复为 'Open menu' (再次点击菜单按钮展开)
+     menuButton.innerHTML='<i data-lucide="menu"></i>'; //菜单按钮图标占位符恢复为 <i data-lucide="menu"></i>
+     lucide.createIcons(); //调用图标库把恢复后的菜单图标渲染出来
+   })); //收尾 446行开始的检索监听循环
+   const reduced=window.matchMedia('(prefers-reduced-motion: reduce)').matches; //检测用户是否开启减弱动态效果，boolean 结果 (true or false) 存入常量 "reduced" (降低)
+   const reveals=document.querySelectorAll('.reveal'); //获取页面所有 .reveal 元素集合，存入常量 "reveal" (滚动显示动画)
+   if(reduced){ //如果用户开启减弱效果 (reduced = true)，进入分支
+     reveals.forEach(el=>el.classList.add('visible')); //找到滚动显示动画的全部元素 (el 指找到的某一个元素) 加上 'visible' (可见) 类让它显示，跳过滚动动画
+   }else{ //如果用户未开启减弱效果，进入分支，用交叉观察器监听元素进入屏幕
+     const revealObserver=new IntersectionObserver(entries=>entries.forEach(entry=>{ 
+      //创建 "IntersectionObserver" (交叉观察器) 实例 "revealObserver" (动画观察器)，当观察元素交叉状态变化，找到 entries (entry 指某个观察变化条目)
+       if(entry.isIntersecting){ //判断 entry.target (观察条目对应的具体 DOM 元素 (HTML 标签转换为 JavaScript 可识别操作的对象)) 是否进入视口交叉区域
+         entry.target.classList.add('visible'); //进入视口的元素 entry.target 加上可见类，触发显现过渡
+         revealObserver.unobserve(entry.target); //停止观察 entry.target，避免重复触发
+       } //收尾 460行假设判断
+     }),{threshold:.12}); //收尾 458行循环，传入触发条件 (元素至少 12%进入视口)，完成动画观察器创建
+     reveals.forEach(el=>revealObserver.observe(el)); //找到 reveals 全部元素 (el)，让动画观察器监听
+   } //收尾 457行分支
+   const mechanism=document.getElementById('mechanism'); //获取 id = "mechanism" 的公益筹资机制卡片元素 (有 mechanism 属性的元素) 存入常量 "mechanism" (机制)
+   let counted=false; //声明 boolean 变量 "counted" (计算) 设为 false，记录数字动画是否已经跑过一轮
+   const mechanismObserver=new IntersectionObserver(entries=>{ //新交叉观察器 mechanismObserver (机制观察器) 监听 mechanism 属性进入视口时机
+     if(!entries[0].isIntersecting||counted)return; //如果第一个观察条目 entries[0] 还没进入视口 或 计算 = true，直接 return (返回) 提前结束，不继续往下执行
+     counted=true; //把计算设为 true，锁定只执行一次计数动画
+     mechanism.classList.add('is-active'); //给 mechanism 属性添加 'is-active' (活跃)类，激活对应动画
+     if(!reduced){ //如果用户没有开启减弱效果，进入数字递增动画分支
+       const total=document.getElementById('total-counter'),duration=1400,start=performance.now(); 
+      //同时定义常量：total (数字显示节点 'total-counter'(总计数) 属性)、duration (动画时长 = 1400 毫秒)、start (动画开始时间，即 performance.now() (立刻))
+       total.textContent='0'; //动画开始前把 total-counter 属性设为 0
+       function tick(now){ //定义逐帧更新函数 "tick"，参数 "now" 指当前帧的时间戳
+         const t=Math.min((now-start)/duration,1); //计算动画进度比例 t (从 0 到 1)
+         total.textContent=String(Math.round(120*(1-Math.pow(1-t,3)))); 
+        //按三次方缓动公式算 0-120 之间当前整数值，四舍五入后更新总集数属性的显示文本
+         if(t<1)requestAnimationFrame(tick); //判断如果动画进度 t < 1 (1400毫秒动画未完成)，调用函数请求浏览器在下一帧继续执行逐帧更新函数
+       } //收尾 477行函数体
+       requestAnimationFrame(tick); //首次触发请求，启动逐帧计数滚动动画循环
+     } //收尾 471行分支
+     mechanismObserver.disconnect(); //调用机制观察器停止监听
+   },{threshold:.4}); //收尾 467行机制观察器循环函数，机制属性至少 40%进入视口触发观察器
+   mechanismObserver.observe(mechanism); //让机制观察器开始监听有机制属性的元素
+   const links=[...menu.querySelectorAll('a')]; //收集菜单导航栏所有锚点标签链接 <a> 转成数组存入常量 "links" (链接)
+   const sections=links.map(a=>document.querySelector(a.getAttribute('href'))); 
+   //找到链接数组 (a 指某个具体导航超链接元素)， 读取 href 属性值 (锚点选择器)，用函数找到页面对应区块元素组成新数组 "sections" (区块)
+   let scrollPending=false; //声明可变 boolean 变量 "scrollPending" (滚动帧调度状态) 设为 false
+   function updateScroll(){ //声明 updateScroll (滚动进度条更新) 函数
+     const max=document.documentElement.scrollHeight-innerHeight; //算页面可向下垂直滚动最大像素距离 "max" (即 文档总高度 - 视口高度)
+     document.getElementById('progress').style.width=(max>0?scrollY/max*100:0)+'%'; 
+    //按当前垂直滚动距离 scrollY 占 max 的百分比设置 id = "progress" (进度属性) 进度条元素的宽度百分比
+     let current=-1; //声明变量 current (当前滚动位置匹配到的区块序号) 设为 -1 (表示目前没有任何区块满足触发条件)
+     sections.forEach((section,i)=>{if(section.getBoundingClientRect().top<=150)current=i;}); 
+    //找到区块数组，如果区块顶部距离视口顶部像素距离 <= 150，把当前滚动位置匹配到的区块序号更新为序号 i (区块在数组的序号)
+     links.forEach((a,i)=>a.classList.toggle('active',i===current)); 
+    //找到链接数组，当 i 为当前滚动位置匹配到的区块序号，给链接加上 'active' (高亮) 类，反之亦然
+     scrollPending=false; //把滚动帧调度状态重置为 false (本轮滚动更新完成)
+   }//收尾 492行函数体
+   const bookingFormEl = document.getElementById('booking-form'); //获取有 id = "booking-form" 属性的预约表单元素存入常量 "bookingFormEl" (预约表单)
+   const bookingSummaryEl = document.getElementById('booking-summary'); //获取有 id = "booking-summary" 属性的预约摘要显示区域元素存入常量 "bookingSummaryEl" (预约摘要)
+   if (bookingFormEl && bookingSummaryEl) { //判断如果预约表单 和 预约摘要两个元素都存在，进入内部绑定表单提交事件
+     bookingFormEl.addEventListener('submit', e => { //为预约表单绑定表单提交 (submit) 监听器，用户点击提交按钮时执行循环 (e 指提交事件对象)
+       e.preventDefault(); //阻止表单提交的默认浏览器行为 (默认：提交表单刷新页面)
+       const name = document.getElementById('client-name').value.trim() || 'Sample Family Request'; 
+      //读取 id = "client-name" 输入框属性的值，用 .trim() 去掉收尾多余空格，存入常量 "name" (姓名)
+       const serviceSelect = document.getElementById('service-type'); //获取有 id = "service-type" 属性的服务类型下拉框元素，存入常量 "serviceSelect" (选择服务)
+       const serviceName = serviceSelect.value; //读取选择服务属性当前选中的选项值，存入常量 "serviceName" (服务名称)
+       const basePrice = Number(serviceSelect.selectedOptions[0]?.dataset.price || 120); 
+      //去除当前选中项 (selectedOptions[0]) 的自定义属性 "data-price" 的值，用 Number(...)转换成数字，存入常量 "basePrice" (初始价格)
+       const distance = document.getElementById('distance-km').value; //读取 id = "distance-km" 距离下拉框属性当前选中的值，存入常量 "distance" (距离)
+       const scope = document.getElementById('care-scope').value; //读取 id = "care-scope" 照护范围下拉框属性当前选中的值，存入常量 "scope" (范围)
+       const slot = document.getElementById('preferred-slot').value.trim() || 'Flexible / To be arranged'; 
+      //读取 id = "preferred-slot" 时间段输入框属性的值，去掉收尾空格，留白使用默认值 ‘Flexible / To be arranged’，存入常量 "slot" (时间段)
+       const addOn = document.getElementById('pay-forward-opt').checked; //读取 id = "pay-forward-opt" 复选框属性的勾选状态 (boolean 值)，存入常量 "addOn" (附加服务)
+       const total = basePrice + (addOn ? 10 : 0); //计算 total 拟定总价 (基础价格 baseprice + 公益附加金额 (若 addOn勾选附加 10，否则加 0))
+       const outOfScope = //声明 boolean 常量 "outOfScope" (服务范围外)，判断当前选择是否超出非医疗服务 或 20公里范围外边界
+         scope.toLowerCase().includes('wound') || 
+         scope.toLowerCase().includes('clinical') || 
+         distance.toLowerCase().includes('beyond'); 
+      //照护范围 (scope) 以及 距离 (distance) 转成小写检测是否包含关键字，|| 满足任一条件即为真，结束服务范围外 (outOfScope) boolean 表达式
+       const noticeHtml = outOfScope //声明常量 noticeHtml：根据服务范围外的真假选择对应的提示框 HTML 片段
          ? `<div class="flags-box warning"><strong>Assignment note:</strong> Selected option flags a potential non-medical or 20 km PJ radius boundary that would normally require a follow-up check.</div>`
+        //当服务范围外为真，使用模板字符串生成警告类提示框
          : `<div class="flags-box suitable"><strong>Assignment note:</strong> Fits proposed non-medical home bathing and 20 km PJ service parameters (prototype UI only).</div>`;
-
-       bookingSummaryEl.innerHTML = `
+      //当服务范围外为假，使用模板字符串生成适用类提示框
+       bookingSummaryEl.innerHTML = 
          <div class="summary-card-box">
            <div class="summary-top">
              <div>
